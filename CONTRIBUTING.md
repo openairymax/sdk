@@ -21,7 +21,8 @@
 | desktop | `npm ci && npm run test:run` |
 | docker | Dockerfile 存在性校验（`ls Dockerfile*` + compose 文件） |
 
-CI（各仓库 `.github/workflows/ci.yml`）会真实运行上述测试，失败即任务失败。
+CI 已收口到伞仓宿主 `agentrt/.github/workflows/leaf-sdk-ci.yml` 与
+`leaf-tui-ci.yml`，由统一工作流真实运行上述测试，失败即任务失败。
 
 ## 2. 版本策略
 
